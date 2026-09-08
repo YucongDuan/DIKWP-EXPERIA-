@@ -1,7 +1,9 @@
 # DIKWP-EXPERIA²
 
-**Open Experience Commons, Causal Learning, Safe Exploration and Meta-Adaptation System**  
-中文：**开放经验公地、因果学习、安全探索与自我规则演化系统**
+Created by Yucong Duan (段玉聪).
+
+Open Experience Commons, Causal Learning, Safe Exploration and Meta-Adaptation System  
+中文：开放经验公地、因果学习、安全探索与自我规则演化系统
 
 ## Core correction
 
